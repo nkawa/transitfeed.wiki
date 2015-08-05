@@ -8,6 +8,6 @@ General Transit Feed Specification (GTFS)を Python から操作可能なコー�
 
 
 
-::http://ucl.nuee.nagoya-u.ac.jp/::名古屋大学　河口研
+http://ucl.nuee.nagoya-u.ac.jp/ 名古屋大学　河口研
 
 
